@@ -85,7 +85,7 @@ export const INITIATIVES_SECTION_DATA = [
     infoText: "",
     advertText: "",
     linkText: "Learn more",
-    href: "/initiatives/permissionless-paths",
+    href: "/initiatives/permissionless-paths/research-report",
     filterKey: "research",
   },
   {
@@ -145,7 +145,7 @@ export const INITIATIVES_FILTER_KEYS = [
 export const NAV_LINKS = [
   { href: "/about", text: "About" },
   { href: "/initiatives", text: "Initiatives" },
-  { href: "/initiatives/permissionless-paths", text: "Research" },
+  { href: "/initiatives/permissionless-paths/research-report", text: "Research" },
   { href: "https://github.com/waye-dev/waye/blob/main/doc/FAQ.md", text: "FAQ" },
 ];
 
